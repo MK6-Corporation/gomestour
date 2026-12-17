@@ -1,0 +1,115 @@
+{
+ "hero1": {
+  "arq": "cf-hero.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "hero2": {
+  "arq": "cn-hero.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "hero3": {
+  "arq": "gu-hero.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "cf-destino": {
+  "arq": "cf-destino.webp",
+  "w": 900,
+  "h": 1125,
+  "alt": "",
+  "legenda": ""
+ },
+ "cf-card": {
+  "arq": "cf-card.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "cn-destino": {
+  "arq": "cn-destino.webp",
+  "w": 900,
+  "h": 1125,
+  "alt": "",
+  "legenda": ""
+ },
+ "cn-card": {
+  "arq": "cn-card.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "gu-destino": {
+  "arq": "gu-destino.webp",
+  "w": 900,
+  "h": 1125,
+  "alt": "",
+  "legenda": ""
+ },
+ "gu-card": {
+  "arq": "gu-card.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "",
+  "legenda": ""
+ },
+ "cf-g1": {
+  "arq": "cf-g1.webp",
+  "w": 1200,
+  "h": 900,
+  "alt": "Piscinas naturais de água turquesa em Cabo Frio",
+  "legenda": "Água turquesa · Cabo Frio"
+ },
+ "cn-g2": {
+  "arq": "cn-g2.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "Tobogã no diRoma Acqua Park",
+  "legenda": "diRoma Acqua Park · Caldas Novas"
+ },
+ "gu-g1": {
+  "arq": "gu-g1.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "Praia de Guarapari com banana boat",
+  "legenda": "Praia do Centro · Guarapari"
+ },
+ "cf-g2": {
+  "arq": "cf-g2.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "Forte São Mateus visto do alto",
+  "legenda": "Forte São Mateus · Cabo Frio"
+ },
+ "cn-g3": {
+  "arq": "cn-g3.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "Piscina de ondas no diRoma Acqua Park",
+  "legenda": "Piscina de ondas · Caldas Novas"
+ },
+ "cf-g3": {
+  "arq": "cf-g3.webp",
+  "w": 1000,
+  "h": 750,
+  "alt": "Pedras e ponte sobre o mar em Cabo Frio",
+  "legenda": "Passeios e mergulho · Cabo Frio"
+ },
+ "_galeria": [
+  "cf-g1",
+  "cn-g2",
+  "gu-g1",
+  "cf-g2",
+  "cn-g3",
+  "cf-g3"
+ ]
+}

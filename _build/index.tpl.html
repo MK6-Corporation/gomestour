@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gomes Tur | Férias: Cabo Frio, Caldas Novas e Guarapari saindo de BH e região</title>
+<meta name="description" content="Excursões de ônibus semi leito para Cabo Frio, Caldas Novas e Guarapari, com hospedagem e café da manhã. Saídas de BH e região. Sinal de 30% no Pix e restante parcelado sem juros.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Férias | Gomes Tur">
+<meta property="og:description" content="{{N_PACOTES}} saídas para Cabo Frio, Caldas Novas e Guarapari, a partir de R$ {{MENOR}} por pessoa.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#0b2a6b">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Kaushan+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Meta Pixel: troque o ID aqui, no obrigado.html e em assets/js/main.js (PIXEL_ID) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','SEU_PIXEL_ID');fbq('track','PageView');
+</script>
+<script src="assets/js/pacotes.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <div class="wrap topo__in">
+    <a href="#inicio" class="marca" aria-label="Gomes Tur, início">
+      <img src="assets/img/logo-emblema.webp" alt="Gomes Tur Excursões e Turismo" width="790" height="646">
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#destinos">Destinos</a>
+      <a href="#pacotes">Datas e valores</a>
+      <a href="#embarques">Embarques</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--zap btn--sm js-zap" href="https://wa.me/5531996935670?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20as%20excurs%C3%B5es." target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-zap"/></svg>
+      <span>(31) 99693-5670</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__sol" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="script hero__kicker">Viva mais, viajando!</p>
+      <h1>Férias <span>é com a Gomes Tur</span></h1>
+      <p class="hero__sub">Excursões de ônibus semi leito saindo de BH e região para <b>Cabo Frio</b>, <b>Caldas Novas</b> e <b>Guarapari</b>, com hospedagem e café da manhã.</p>
+      <div class="hero__preco">
+        <small>a partir de</small>
+        <strong>R$ {{MENOR}}</strong>
+        <small>por pessoa</small>
+      </div>
+      <div class="hero__acoes">
+        <a href="#pacotes" class="btn btn--sol">Ver as {{N_PACOTES}} datas</a>
+        <a href="#reserva" class="btn btn--ghost">Quero reservar</a>
+      </div>
+      <ul class="hero__chips">
+        <li>Sinal de 30% no Pix</li>
+        <li>Restante parcelado sem juros</li>
+      </ul>
+    </div>
+    <div class="hero__fotos" aria-hidden="true">
+      <figure class="polaroid p1">{{HERO_1}}<figcaption>Cabo Frio</figcaption></figure>
+      <figure class="polaroid p2">{{HERO_2}}<figcaption>Caldas Novas</figcaption></figure>
+      <figure class="polaroid p3">{{HERO_3}}<figcaption>Guarapari</figcaption></figure>
+    </div>
+  </div>
+{{ESTRADA}}
+  <svg class="onda" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c180 40 360 50 540 30S900 0 1080 10s270 40 360 50v30H0z"/></svg>
+</section>
+
+<!-- DESTINOS -->
+<section class="destinos" id="destinos">
+  <div class="wrap">
+    <header class="secao-tit">
+      <p class="script">Para onde vamos?</p>
+      <h2>Três destinos, um mês inteiro de férias</h2>
+      <p>Praia no Rio, praia no Espírito Santo ou águas quentes em Goiás. Escolha o seu.</p>
+    </header>
+    <div class="destinos__grade">{{DESTINOS}}
+    </div>
+  </div>
+</section>
+
+<!-- PACOTES -->
+<section class="pacotes" id="pacotes">
+  <div class="wrap">
+    <header class="secao-tit">
+      <p class="script">Escolha sua data</p>
+      <h2>Próximas saídas</h2>
+      <p>Valores por pessoa. Toque no destino para filtrar.</p>
+    </header>
+    <div class="filtros" role="toolbar" aria-label="Filtrar por destino">
+{{FILTROS}}
+    </div>
+    <div class="cards">{{CARDS}}
+    </div>
+  </div>
+</section>
+
+<!-- O QUE INCLUI -->
+<section class="inclui" id="inclui">
+  <div class="wrap">
+    <header class="secao-tit">
+      <p class="script">Tudo organizado</p>
+      <h2>Você embarca perto de casa e chega com tudo resolvido</h2>
+    </header>
+    <ul class="itens">
+      <li class="reveal"><span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-bus"/></svg></span><div><h3>Ônibus semi leito</h3><p>Ida e volta com poltronas reclináveis, saindo de BH e região.</p></div></li>
+      <li class="reveal"><span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-cama"/></svg></span><div><h3>Hospedagem</h3><p>Pousada ou hotel durante toda a viagem, conforme o pacote.</p></div></li>
+      <li class="reveal"><span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-cafe"/></svg></span><div><h3>Café da manhã</h3><p>Incluso em todos os pacotes.</p></div></li>
+      <li class="reveal"><span class="ico ico--laranja"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-onda"/></svg></span><div><h3>Caldas Novas completo</h3><p>Exclusive diRoma, almoço e entrada no diRoma Acqua Park.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria-sec">
+  <div class="wrap">
+    <header class="secao-tit">
+      <p class="script">O mar te espera!</p>
+      <h2>Sol, praia, piscina e boa companhia</h2>
+    </header>
+    <div class="galeria">{{GALERIA}}</div>
+  </div>
+</section>
+
+<!-- EMBARQUES / ROTA -->
+<section class="embarques" id="embarques">
+  <div class="wrap">
+    <div class="secao-tit secao-tit--claro">
+      <p class="script">Perto de você</p>
+      <h2>Embarque na sua cidade</h2>
+      <p>O ônibus passa pela sua cidade e segue direto para o destino. As cidades de embarque variam por pacote, e cada card mostra as do seu.</p>
+    </div>
+    <div class="rota" id="rota">
+      <svg class="rota__mapa" viewBox="0 0 1000 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <path id="rota-path" d="M40 70 C 160 40, 220 120, 320 110 S 470 60, 560 120 S 720 210, 820 180 S 930 150, 960 200" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="14" stroke-linecap="round"/>
+        <path id="rota-feita" d="M40 70 C 160 40, 220 120, 320 110 S 470 60, 560 120 S 720 210, 820 180 S 930 150, 960 200" fill="none" stroke="#ffd21f" stroke-width="6" stroke-linecap="round"/>
+        <path d="M40 70 C 160 40, 220 120, 320 110 S 470 60, 560 120 S 720 210, 820 180 S 930 150, 960 200" fill="none" stroke="#0b2a6b" stroke-width="2" stroke-dasharray="10 12"/>
+      </svg>
+      <ol class="rota__pontos">
+        <li data-p="0"><b>Betim</b></li>
+        <li data-p=".1"><b>Contagem</b></li>
+        <li data-p=".2"><b>BH</b></li>
+        <li data-p=".31"><b>Ouro Branco</b></li>
+        <li data-p=".41"><b>Congonhas</b></li>
+        <li data-p=".51"><b>Lafaiete</b></li>
+        <li data-p=".62"><b>Carandaí</b></li>
+        <li data-p=".74"><b>Barbacena</b></li>
+        <li class="rota__fim" data-p=".98"><b>Seu destino</b><small>férias!</small></li>
+      </ol>
+      <div class="rota__bus" data-bus></div>
+    </div>
+    <ol class="rota__lista" aria-label="Cidades de embarque">
+      <li data-p="0">Betim</li><li data-p=".1">Contagem</li><li data-p=".2">BH</li><li data-p=".31">Ouro Branco</li><li data-p=".41">Congonhas</li><li data-p=".51">Lafaiete</li><li data-p=".62">Carandaí</li><li data-p=".74">Barbacena</li><li data-p=".98">Seu destino ☀️</li>
+    </ol>
+    <p class="rota__nota">Horários e locais exatos de embarque são confirmados pelo WhatsApp.</p>
+  </div>
+</section>
+
+<!-- RESERVA / PRÉ-QUALIFICAÇÃO -->
+<section class="reserva" id="reserva">
+  <div class="wrap reserva__in">
+    <div class="reserva__txt">
+      <p class="script">Garanta sua vaga</p>
+      <h2>Monte sua viagem em 1 minuto</h2>
+      <p>Responda algumas perguntas rápidas. No final você vê a estimativa do valor e manda tudo pronto no WhatsApp para o Ademilson confirmar a vaga.</p>
+      <ul class="check">
+        <li>Sinal de 30% no Pix</li>
+        <li>Restante parcelado sem juros no cartão</li>
+        <li>Atendimento direto pelo WhatsApp</li>
+      </ul>
+      <p class="reserva__alt">Prefere reservar sozinho? Use o <a href="https://gomestur.suareservaonline.com.br/" target="_blank" rel="noopener">sistema de reservas online</a>.</p>
+    </div>
+
+    <form class="quiz" id="quiz" novalidate>
+      <div class="quiz__progresso" aria-hidden="true">
+        <div class="quiz__estrada"><div class="quiz__feito"></div></div>
+        <div class="quiz__bus" data-bus></div>
+        <span class="quiz__praia">🏖️</span>
+      </div>
+      <p class="quiz__passo" aria-live="polite">Etapa <b id="q-n">1</b> de <span id="q-t">7</span></p>
+
+      <fieldset class="etapa ativa" data-etapa="destino">
+        <legend>Para onde você quer ir?</legend>
+        <div class="opcoes opcoes--fotos">
+{{QUIZ_DESTINOS}}
+        </div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="saida">
+        <legend>Qual data combina com você?</legend>
+        <div class="opcoes opcoes--2" id="q-saidas"></div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="grupo">
+        <legend>Quem vai com você?</legend>
+        <div class="contadores">
+          <div class="contador"><span><b>Adultos</b><small>13 anos ou mais</small></span><div class="cnt"><button type="button" data-d="-1" aria-label="Menos adultos">−</button><input name="adultos" type="number" value="2" min="1" max="20" readonly aria-label="Adultos"><button type="button" data-d="1" aria-label="Mais adultos">+</button></div></div>
+          <div class="contador"><span><b>Crianças</b><small>até 12 anos</small></span><div class="cnt"><button type="button" data-d="-1" aria-label="Menos crianças">−</button><input name="criancas" type="number" value="0" min="0" max="20" readonly aria-label="Crianças"><button type="button" data-d="1" aria-label="Mais crianças">+</button></div></div>
+        </div>
+        <div class="campo campo--idades" hidden>
+          <label for="q-idades">Idade das crianças</label>
+          <input id="q-idades" name="idades" type="text" placeholder="Ex.: 5 e 9 anos">
+        </div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="quarto">
+        <legend>Que tipo de quarto você prefere?</legend>
+        <div class="opcoes">
+          <label class="op"><input type="radio" name="quarto" value="duplo" required><span><b>Duplo/casal</b><small>Só você e mais uma pessoa</small></span></label>
+          <label class="op"><input type="radio" name="quarto" value="triplo"><span><b id="q-triplo">Triplo/quádruplo</b><small>Valor menor por pessoa</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="embarque">
+        <legend>Onde você vai embarcar?</legend>
+        <div class="opcoes opcoes--chips" id="q-embarques"></div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="momento">
+        <legend>Quando você pretende fechar?</legend>
+        <div class="opcoes">
+          <label class="op"><input type="radio" name="momento" value="Quero fechar agora" required><span><b>Quero fechar agora</b><small>Já posso pagar o sinal no Pix</small></span></label>
+          <label class="op"><input type="radio" name="momento" value="Nesta semana"><span><b>Nesta semana</b><small>Só falta combinar com o grupo</small></span></label>
+          <label class="op"><input type="radio" name="momento" value="Ainda pesquisando"><span><b>Ainda estou pesquisando</b><small>Quero tirar dúvidas primeiro</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="etapa" data-etapa="contato">
+        <legend>Pronto! Para quem enviamos a reserva?</legend>
+        <div class="resumo" id="q-resumo"></div>
+        <div class="campo"><label for="q-nome">Seu nome</label><input id="q-nome" name="nome" type="text" autocomplete="name" required></div>
+        <div class="campo"><label for="q-tel">Seu WhatsApp</label><input id="q-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(31) 9 0000-0000" required></div>
+        <label class="lgpd"><input type="checkbox" name="lgpd" required><span>Autorizo a Gomes Tur a falar comigo sobre esta reserva, conforme a <a href="politica-de-privacidade.html" target="_blank">política de privacidade</a>.</span></label>
+      </fieldset>
+
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid">
+      <p class="form__erro" role="alert" hidden></p>
+      <div class="quiz__nav">
+        <button type="button" class="btn btn--link" id="q-voltar" hidden>Voltar</button>
+        <button type="button" class="btn btn--azul" id="q-prox">Continuar</button>
+        <button type="submit" class="btn btn--zap" id="q-enviar" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Enviar pelo WhatsApp</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="duvidas">
+  <div class="wrap wrap--estreito">
+    <header class="secao-tit">
+      <p class="script">Ficou alguma dúvida?</p>
+      <h2>Perguntas frequentes</h2>
+    </header>
+    <details class="reveal"><summary>Como funciona o pagamento?</summary><p>Você paga 30% de sinal no Pix para garantir a vaga. O restante pode ser parcelado sem juros no cartão: em até 6x em Cabo Frio e Guarapari, até 8x na saída de 13/01 para Caldas Novas e até 10x nas saídas de 09/01 e 16/01 para Caldas Novas.</p></details>
+    <details class="reveal"><summary>O que está incluso?</summary><p>Todos os pacotes têm ônibus semi leito ida e volta, hospedagem e café da manhã. Em Caldas Novas a hospedagem é no Exclusive diRoma, com almoço e entrada no diRoma Acqua Park. Em Guarapari são 4 cafés da manhã na saída de 13/01 e 3 na saída de 27/01.</p></details>
+    <details class="reveal"><summary>De onde o ônibus sai?</summary><p>Cabo Frio: BH, Contagem, Congonhas, Lafaiete, Carandaí e Barbacena (na saída de 13/01, também Betim). Caldas Novas: Barbacena, Carandaí, Lafaiete, Congonhas, Ouro Branco, BH, Contagem e Betim. Guarapari: Lafaiete, Congonhas, Ouro Branco e BH. Horários e locais exatos são confirmados pelo WhatsApp.</p></details>
+    <details class="reveal"><summary>Quanto paga criança?</summary><p>Nos pacotes de Cabo Frio, a criança tem valor próprio, mostrado em cada data. Em Caldas Novas e Guarapari, o valor para criança é sob consulta pelo WhatsApp.</p></details>
+    <details class="reveal"><summary>Os valores são por pessoa?</summary><p>Sim. Todos os valores do site são por pessoa. Em Guarapari, consulte o valor para casal.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap final__in">
+    <h2>As vagas do ônibus são limitadas. <span>Garanta a sua.</span></h2>
+    <div class="final__acoes">
+      <a href="#reserva" class="btn btn--sol">Montar minha reserva</a>
+      <a class="btn btn--zap js-zap" href="https://wa.me/5531996935670?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20reservar%20uma%20excurs%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-zap"/></svg>Falar com o Ademilson</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__in">
+    <div class="rodape__marca">
+      <img src="assets/img/logo-emblema.webp" alt="Gomes Tur" width="790" height="646" loading="lazy">
+      <p class="script">Viajar faz bem!</p>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <p><a class="js-zap" href="https://wa.me/5531996935670" target="_blank" rel="noopener">WhatsApp (31) 99693-5670</a></p>
+      <p><a href="https://www.instagram.com/gomes.turexcursoeseturismo/" target="_blank" rel="noopener">@gomes.turexcursoeseturismo</a></p>
+      <p><a href="https://gomestur.suareservaonline.com.br/" target="_blank" rel="noopener">Reservas online</a></p>
+    </div>
+    <div class="rodape__legal">
+      <p>Gomes Tur Excursões e Turismo<br>CNPJ: [PREENCHER] · Cadastur: [PREENCHER]</p>
+      <p>Valores por pessoa, sujeitos a disponibilidade de vagas e alteração sem aviso prévio.</p>
+      <p><a href="politica-de-privacidade.html">Política de privacidade</a> · <a href="creditos.html">Créditos das fotos</a></p>
+    </div>
+  </div>
+  <p class="rodape__copy">© <span id="ano">2026</span> Gomes Tur. Todos os direitos reservados.</p>
+</footer>
+
+<a class="zap-flutua js-zap" href="https://wa.me/5531996935670?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20as%20excurs%C3%B5es." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-zap"/></svg>
+</a>
+
+{{ICONES}}
+</body>
+</html>

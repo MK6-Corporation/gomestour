@@ -1,0 +1,303 @@
+{
+ "destinos": {
+  "cabo-frio": {
+   "nome": "Cabo Frio",
+   "uf": "RJ",
+   "cor": "#1446a0",
+   "tag": "Praia",
+   "frase": "Água azul-turquesa, areia branca e o verão no auge.",
+   "img": "cf-destino",
+   "img_card": "cf-card",
+   "video": "cabo-frio"
+  },
+  "caldas-novas": {
+   "nome": "Caldas Novas",
+   "uf": "GO",
+   "cor": "#e8590c",
+   "tag": "Águas quentes",
+   "frase": "Hospedagem no Exclusive diRoma, almoço e entrada no diRoma Acqua Park.",
+   "img": "cn-destino",
+   "img_card": "cn-card",
+   "video": "caldas-novas"
+  },
+  "guarapari": {
+   "nome": "Guarapari",
+   "uf": "ES",
+   "cor": "#0e9e86",
+   "tag": "Praia",
+   "frase": "Praias de areia monazítica e mar calmo para a família toda.",
+   "img": "gu-destino",
+   "img_card": "gu-card",
+   "video": "guarapari"
+  }
+ },
+ "pacotes": [
+  {
+   "id": "cf-0801",
+   "dest": "cabo-frio",
+   "ida": "08/01",
+   "volta": "13/01",
+   "dias": 6,
+   "precos": {
+    "duplo": 1600,
+    "triplo": 1490,
+    "crianca": 1350
+   },
+   "crianca_txt": "Criança (6 a 12 anos)",
+   "obs": "Consulte o valor para criança de 6 a 9 anos.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem",
+    "Café da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Belo Horizonte",
+    "Contagem",
+    "Congonhas",
+    "Conselheiro Lafaiete",
+    "Carandaí",
+    "Barbacena"
+   ]
+  },
+  {
+   "id": "cn-0901",
+   "dest": "caldas-novas",
+   "ida": "09/01",
+   "volta": "14/01",
+   "dias": 6,
+   "precos": {
+    "pessoa": 2290
+   },
+   "obs": "Consulte o valor para criança.",
+   "inclui": [
+    "Hospedagem no Exclusive diRoma",
+    "Ônibus semi leito",
+    "Café da manhã",
+    "Almoço",
+    "Entrada no diRoma Acqua Park"
+   ],
+   "parcelas": 10,
+   "embarques": [
+    "Barbacena",
+    "Carandaí",
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte",
+    "Contagem",
+    "Betim"
+   ]
+  },
+  {
+   "id": "cf-1301",
+   "dest": "cabo-frio",
+   "ida": "13/01",
+   "volta": "17/01",
+   "dias": 5,
+   "selo": "Festival de Verão",
+   "lineup": [
+    [
+     "15/01",
+     "Alok"
+    ],
+    [
+     "16/01",
+     "Gusttavo Lima"
+    ],
+    [
+     "17/01",
+     "Jorge & Mateus"
+    ]
+   ],
+   "precos": {
+    "duplo": 1300,
+    "triplo": 1200,
+    "crianca": 1090
+   },
+   "triplo_txt": "Quarto compartilhado",
+   "crianca_txt": "Criança (6 a 12 anos)",
+   "obs": "Pousada com piscina.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem em pousada com piscina",
+    "Café da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Betim",
+    "Contagem",
+    "Belo Horizonte",
+    "Congonhas",
+    "Conselheiro Lafaiete",
+    "Carandaí",
+    "Barbacena"
+   ]
+  },
+  {
+   "id": "cn-1301",
+   "dest": "caldas-novas",
+   "ida": "13/01",
+   "volta": "17/01",
+   "dias": 5,
+   "precos": {
+    "duplo": 1833,
+    "triplo": 1742
+   },
+   "triplo_txt": "Quarto triplo",
+   "obs": "Consulte o valor para criança.",
+   "inclui": [
+    "Hospedagem no Exclusive diRoma",
+    "Ônibus semi leito",
+    "Café da manhã",
+    "Almoço",
+    "Entrada no diRoma Acqua Park"
+   ],
+   "parcelas": 8,
+   "embarques": [
+    "Barbacena",
+    "Carandaí",
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte",
+    "Contagem",
+    "Betim"
+   ]
+  },
+  {
+   "id": "gu-1301",
+   "dest": "guarapari",
+   "ida": "13/01",
+   "volta": "17/01",
+   "dias": 5,
+   "horario": "Saída 13/01 às 19h · retorno 17/01 às 15h30",
+   "precos": {
+    "pessoa": 700
+   },
+   "obs": "Consulte o valor para criança e casal.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem",
+    "4 cafés da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte"
+   ]
+  },
+  {
+   "id": "cn-1601",
+   "dest": "caldas-novas",
+   "ida": "16/01",
+   "volta": "21/01",
+   "dias": 6,
+   "precos": {
+    "pessoa": 2290
+   },
+   "obs": "Consulte o valor para criança.",
+   "inclui": [
+    "Hospedagem no Exclusive diRoma",
+    "Ônibus semi leito",
+    "Café da manhã",
+    "Almoço",
+    "Entrada no diRoma Acqua Park"
+   ],
+   "parcelas": 10,
+   "embarques": [
+    "Barbacena",
+    "Carandaí",
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte",
+    "Contagem",
+    "Betim"
+   ]
+  },
+  {
+   "id": "cf-2001",
+   "dest": "cabo-frio",
+   "ida": "20/01",
+   "volta": "24/01",
+   "dias": 5,
+   "precos": {
+    "duplo": 1300,
+    "triplo": 1200,
+    "crianca": 1090
+   },
+   "crianca_txt": "Criança (10 a 12 anos)",
+   "obs": "Consulte o valor para criança de 6 a 9 anos.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem",
+    "Café da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Belo Horizonte",
+    "Contagem",
+    "Congonhas",
+    "Conselheiro Lafaiete",
+    "Carandaí",
+    "Barbacena"
+   ]
+  },
+  {
+   "id": "gu-2701",
+   "dest": "guarapari",
+   "ida": "27/01",
+   "volta": "31/01",
+   "dias": 4,
+   "horario": "Saída 27/01 às 19h · retorno 31/01 às 15h30",
+   "selo": "Menor preço",
+   "precos": {
+    "pessoa": 600
+   },
+   "obs": "Consulte o valor para criança e casal.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem",
+    "3 cafés da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte"
+   ]
+  },
+  {
+   "id": "cf-2801",
+   "dest": "cabo-frio",
+   "ida": "28/01",
+   "volta": "31/01",
+   "dias": 4,
+   "precos": {
+    "duplo": 900,
+    "triplo": 800,
+    "crianca": 700
+   },
+   "crianca_txt": "Criança (6 a 12 anos)",
+   "obs": "Hospedagem em pousada.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem em pousada",
+    "Café da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Belo Horizonte",
+    "Contagem",
+    "Congonhas",
+    "Conselheiro Lafaiete",
+    "Carandaí",
+    "Barbacena"
+   ]
+  }
+ ]
+}

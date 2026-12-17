@@ -1,0 +1,46 @@
+SITE GOMES TUR | Férias: Cabo Frio, Caldas Novas e Guarapari
+================================================
+
+COMO SUBIR NA HOSTINGER
+1. hPanel > Gerenciador de Arquivos > public_html
+2. Envie o gomestur-site.zip e clique em "Extrair". O index.html precisa ficar
+   direto dentro de public_html (não dentro de uma subpasta).
+3. Abra o domínio e teste o quiz até o WhatsApp.
+
+O QUE TROCAR ANTES DE PUBLICAR
+- ID do Meta Pixel: troque SEU_PIXEL_ID em 3 lugares:
+  index.html (no <head>), obrigado.html (no <head>) e assets/js/main.js (PIXEL_ID).
+- Rodapé (index.html): CNPJ e Cadastur estão como [PREENCHER].
+- politica-de-privacidade.html: é um modelo. Preencha o CNPJ e revise.
+- Logo: extraída do criativo, com fundo removido. Versões em assets/img/:
+  logo-emblema.webp/.png (usada no site) e logo-completa.png (com o slogan,
+  melhor em fundo claro). Se receber o arquivo original da logo, substitua.
+- Fotos e vídeos: tirados dos vídeos de Cabo Frio, Guarapari e Caldas Novas.
+  Fotos em assets/img/ (cf-, gu-, cn-) e trechos em assets/video/ (mp4 + webm,
+  sem som, carregam só quando o card do destino aparece na tela).
+  ATENÇÃO: confirme a autorização de uso dos vídeos (os de Cabo Frio e Guarapari
+  vieram do TikTok; o de Caldas Novas é do diRoma). Atualize creditos.html.
+- Pacotes, preços, datas e embarques: edite SÓ o arquivo _build/pacotes.json e
+  rode no terminal, dentro da pasta do site:  python3 _build/build.py
+  Ele regera o index.html (cards, filtros, quiz) e o assets/js/pacotes.js.
+  A pasta _build não precisa ir para a Hostinger (mas não atrapalha).
+- Fotos: o mapa de fotos fica em _build/imagens.json (troque o arquivo e rode o build).
+
+QUIZ DE PRÉ-QUALIFICAÇÃO (6 ou 7 etapas)
+destino > data > pessoas > quarto (só quando o pacote tem duplo/triplo) > embarque
+(só as cidades daquele pacote) > quando pretende fechar > nome + WhatsApp + LGPD.
+Mostra estimativa total e sinal de 30%, depois vai para obrigado.html, que abre
+o WhatsApp (31) 99693-5670 com a mensagem pronta.
+UTMs e fbclid são capturados e guardados na sessão.
+
+EVENTOS DO META PIXEL
+- PageView ........ todas as páginas
+- ViewContent ..... quando a seção de pacotes aparece na tela
+- InitiateCheckout  primeira interação com o quiz
+- QuizEtapa ....... (evento personalizado) a cada etapa do quiz
+- FiltroDestino ... (evento personalizado) clique no filtro de destino
+- Contact ......... clique em qualquer botão de WhatsApp
+- Lead ............ obrigado.html, com value = estimativa da reserva (BRL),
+                    content_name = saída e lead_momento = quando pretende fechar.
+                    Dica: crie uma conversão personalizada com
+                    lead_momento = "Quero fechar agora" para otimizar por lead quente.

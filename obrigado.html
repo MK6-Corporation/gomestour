@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserva enviada | Gomes Tur</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Kaushan+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','SEU_PIXEL_ID');fbq('track','PageView');
+</script>
+<style>
+.ok{min-height:100vh;display:grid;place-items:center;text-align:center;color:#fff;padding:40px 20px;background:linear-gradient(170deg,var(--azul),var(--marinho) 60%,var(--noite))}
+.ok img{width:180px;margin:0 auto 14px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.ok h1{font-size:clamp(2rem,6vw,3.2rem)}
+.ok p{max-width:46ch;margin:0 auto 22px;opacity:.92}
+.ok .script{color:var(--sol);font-size:1.6rem}
+.ok .estrada{height:120px;width:min(640px,100%);margin:0 auto 10px;overflow:hidden}
+</style>
+</head>
+<body>
+<main class="ok">
+  <div>
+    <img src="assets/img/logo-emblema.webp" alt="Gomes Tur" width="790" height="646">
+    <p class="script">Viva mais, viajando!</p>
+    <h1>Sua reserva está a caminho!</h1>
+    <div class="estrada" aria-hidden="true">
+      <div class="estrada__faixa" style="bottom:10px"></div>
+      <div class="bus" style="position:absolute;left:50%;bottom:26px;width:180px;translate:-50% 0">
+        <svg viewBox="0 0 240 100" class="bus__svg"><g class="bus__corpo"><rect x="6" y="8" width="226" height="68" rx="14" fill="#1446a0"/><path d="M14 14h150a6 6 0 0 1 6 6v18H14a4 4 0 0 1-4-4V20a6 6 0 0 1 4-6z" fill="#cfe8ff"/><path d="M44 14v24M78 14v24M112 14v24M146 14v24" stroke="#1446a0" stroke-width="3"/><path d="M180 14h36a12 12 0 0 1 12 12v22h-48z" fill="#cfe8ff"/><path d="M6 50h226v10H6z" fill="#ffd21f"/><path d="M6 60h226v4H6z" fill="#e3262b"/></g><g class="bus__roda" style="transform-origin:58px 78px"><circle cx="58" cy="78" r="15" fill="#1d1d24"/><circle cx="58" cy="78" r="7" fill="#c9d2e3"/><path d="M58 71v14M51 78h14" stroke="#1d1d24" stroke-width="2.5"/></g><g class="bus__roda" style="transform-origin:92px 78px"><circle cx="92" cy="78" r="15" fill="#1d1d24"/><circle cx="92" cy="78" r="7" fill="#c9d2e3"/><path d="M92 71v14M85 78h14" stroke="#1d1d24" stroke-width="2.5"/></g><g class="bus__roda" style="transform-origin:190px 78px"><circle cx="190" cy="78" r="15" fill="#1d1d24"/><circle cx="190" cy="78" r="7" fill="#c9d2e3"/><path d="M190 71v14M183 78h14" stroke="#1d1d24" stroke-width="2.5"/></g></svg>
+      </div>
+    </div>
+    <p>Estamos abrindo o WhatsApp com os dados da sua viagem. É só tocar em <b>enviar</b> lá na conversa para o Ademilson confirmar sua vaga.</p>
+    <a id="abrir" class="btn btn--zap" href="https://wa.me/5531996935670">Abrir o WhatsApp</a>
+    <p style="margin-top:22px;font-size:.9rem"><a href="index.html">Voltar ao site</a></p>
+  </div>
+</main>
+<script>
+(function(){
+  var d={}; try{d=JSON.parse(sessionStorage.getItem('gt_lead')||'{}')}catch(e){}
+  var url='https://wa.me/5531996935670'+(d.msg?'?text='+encodeURIComponent(d.msg):'');
+  document.getElementById('abrir').href=url;
+  if(d.msg && !sessionStorage.getItem('gt_lead_ok')){
+    sessionStorage.setItem('gt_lead_ok','1');
+    fbq('track','Lead',{content_name:d.saida||'',value:d.valor||0,currency:'BRL',lead_momento:d.momento||''});
+    setTimeout(function(){location.href=url},2200);
+  }
+  document.getElementById('abrir').addEventListener('click',function(){fbq('track','Contact')});
+})();
+</script>
+</body>
+</html>

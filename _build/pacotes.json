@@ -90,6 +90,30 @@
    ]
   },
   {
+   "id": "gu-1201",
+   "dest": "guarapari",
+   "ida": "12/01",
+   "volta": "17/01",
+   "dias": 6,
+   "horario": "Saída 12/01 às 19h · retorno 17/01 às 15h30",
+   "precos": {
+    "pessoa": 700
+   },
+   "obs": "Consulte o valor para criança e casal.",
+   "inclui": [
+    "Ônibus semi leito",
+    "Hospedagem",
+    "4 cafés da manhã"
+   ],
+   "parcelas": 6,
+   "embarques": [
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte"
+   ]
+  },
+  {
    "id": "cf-1301",
    "dest": "cabo-frio",
    "ida": "13/01",
@@ -163,30 +187,6 @@
     "Belo Horizonte",
     "Contagem",
     "Betim"
-   ]
-  },
-  {
-   "id": "gu-1301",
-   "dest": "guarapari",
-   "ida": "13/01",
-   "volta": "17/01",
-   "dias": 5,
-   "horario": "Saída 13/01 às 19h · retorno 17/01 às 15h30",
-   "precos": {
-    "pessoa": 700
-   },
-   "obs": "Consulte o valor para criança e casal.",
-   "inclui": [
-    "Ônibus semi leito",
-    "Hospedagem",
-    "4 cafés da manhã"
-   ],
-   "parcelas": 6,
-   "embarques": [
-    "Conselheiro Lafaiete",
-    "Congonhas",
-    "Ouro Branco",
-    "Belo Horizonte"
    ]
   },
   {

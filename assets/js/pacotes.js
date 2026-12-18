@@ -64,6 +64,26 @@ window.GT_DADOS = {
    "selo": ""
   },
   {
+   "id": "gu-1201",
+   "dest": "guarapari",
+   "ida": "12/01",
+   "volta": "17/01",
+   "dias": 6,
+   "precos": {
+    "pessoa": 700
+   },
+   "obs": "Consulte o valor para criança e casal.",
+   "parcelas": 6,
+   "embarques": [
+    "Conselheiro Lafaiete",
+    "Congonhas",
+    "Ouro Branco",
+    "Belo Horizonte"
+   ],
+   "triplo_txt": "Triplo/quádruplo",
+   "selo": ""
+  },
+  {
    "id": "cf-1301",
    "dest": "cabo-frio",
    "ida": "13/01",
@@ -111,26 +131,6 @@ window.GT_DADOS = {
     "Betim"
    ],
    "triplo_txt": "Quarto triplo",
-   "selo": ""
-  },
-  {
-   "id": "gu-1301",
-   "dest": "guarapari",
-   "ida": "13/01",
-   "volta": "17/01",
-   "dias": 5,
-   "precos": {
-    "pessoa": 700
-   },
-   "obs": "Consulte o valor para criança e casal.",
-   "parcelas": 6,
-   "embarques": [
-    "Conselheiro Lafaiete",
-    "Congonhas",
-    "Ouro Branco",
-    "Belo Horizonte"
-   ],
-   "triplo_txt": "Triplo/quádruplo",
    "selo": ""
   },
   {
